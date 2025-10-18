@@ -1,0 +1,20 @@
+# Copy this file to config.yaml and fill in your own subscription URLs.
+# The scraper supports Clash YAML, base64 (SS/VMess/Trojan) subscriptions, and plain URI lists.
+# Examples below are commented placeholders – replace them with public sources you trust.
+sources:
+  # - "https://example.com/path/to/clash.yaml"
+  # - "https://example.com/path/to/subscription.txt"
+  # - "file://./local-subscription.txt"
+
+timeouts:
+  request: 15
+  latency: 5
+
+# Maximum parallel operations for DNS resolution and latency checks.
+concurrency: 8
+
+# Enable to run TCP latency checks before exporting.
+enable_latency_check: false
+
+geoip:
+  provider: ip-api
