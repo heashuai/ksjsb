@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="240" height="160" viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+  <rect width="240" height="160" fill="#F7F7F7"/>
+  <circle cx="120" cy="80" r="40" fill="#FFF1B8" stroke="#D4A017"/>
+  <text x="120" y="85" text-anchor="middle" font-family="Arial" font-size="18" fill="#D4A017">QC</text>
+  <text x="120" y="140" text-anchor="middle" font-family="Arial" font-size="14" fill="#D4A017">质检示意占位</text>
+</svg>
