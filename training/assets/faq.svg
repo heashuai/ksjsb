@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="240" height="160" viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+  <rect width="240" height="160" fill="#F7F7F7"/>
+  <rect x="40" y="40" width="160" height="80" rx="8" fill="#E8E8FF" stroke="#5C5CD6"/>
+  <text x="120" y="85" text-anchor="middle" font-family="Arial" font-size="40" fill="#5C5CD6">?</text>
+  <text x="120" y="140" text-anchor="middle" font-family="Arial" font-size="14" fill="#5C5CD6">常见问题占位</text>
+</svg>

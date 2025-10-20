@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.DS_Store
+.env
+.venv/
+venv/
+.env*/
+
+# Office temp
+~$*.pptx
+~$*.docx
+
+# Reports/output caches
+*.log
